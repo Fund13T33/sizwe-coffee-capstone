@@ -1,0 +1,11 @@
+product_line,channel,net_contribution_pct
+Bulk Commercial,Wholesale,1.0
+Decaf,Wholesale,18.0
+House Blend,Wholesale,20.9
+Capsules,Wholesale,23.2
+Single Origin,Wholesale,24.4
+Bulk Commercial,Subscription,3.7
+Decaf,Subscription,22.4
+House Blend,Subscription,23.8
+Capsules,Subscription,28.1
+Single Origin,Subscription,31.6

@@ -1,0 +1,13 @@
+channel,fy,cost_item,cost_group,amount
+Wholesale,2025,sales_team,1 Cost to win,9171345.0
+Wholesale,2025,listing_fees,1 Cost to win,7207500.0
+Wholesale,2025,trade_promotions,1 Cost to win,5733763.43
+Wholesale,2025,distribution,2 Cost to serve,15582166.89
+Wholesale,2025,warehousing,2 Cost to serve,15037528.34
+Wholesale,2025,debtor_funding,3 Cost to finance,8510000.0
+Subscription,2025,sales_team,1 Cost to win,3660594.0
+Subscription,2025,listing_fees,1 Cost to win,0.0
+Subscription,2025,trade_promotions,1 Cost to win,0.0
+Subscription,2025,distribution,2 Cost to serve,10336429.11
+Subscription,2025,warehousing,2 Cost to serve,6403424.66
+Subscription,2025,debtor_funding,3 Cost to finance,172500.0
