@@ -78,7 +78,7 @@ Nine findings, each classified as a **data-quality problem** or a **real busines
 - Listing fees are R7.2m in the detail file but R2.5m in the general ledger.
 - Trade promotions are R5.7m in the detail file but R4.7m in the ledger.
 - The ledger mixes purchases (R406m) and sales postings in one account.
-- One unbalanced journal of R14,820.
+- 19 journals do not balance (the largest is R14,820).
 
 **Real business features**
 - 243 wholesale customers are over their credit limit (R55.8m owed).
@@ -91,7 +91,7 @@ Nine findings, each classified as a **data-quality problem** or a **real busines
 
 ## 📈 Findings and report
 
-The Power BI report (`05_pack.pbix`) has five pages: the answer, why margin fell, where the cash went, what gross margin hides, and the ask.
+The Power BI report (`capstone_sizwe.pbix.`) has five pages: the answer, why margin fell, where the cash went, what gross margin hides, and the ask.
 
 ![Margin bridge](images/bridge.png)
 
