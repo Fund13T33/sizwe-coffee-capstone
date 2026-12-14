@@ -141,7 +141,7 @@ The Power BI report (`capstone_sizwe.pbix.`) has five pages: the answer, why mar
 | `02_analysis.sql` | Commented SQL queries |
 | `03_analysis.ipynb` | Python analysis with output |
 | `04_model.xlsx` | Financial model with assumptions on their own sheet |
-| `05_pack.pbix` / `05_pack.pdf` | Power BI report and PDF copy |
+| `capstone_sizwe.pbix.` / `capstone_sizwe.pbix.` | Power BI report and PDF copy |
 | `06_board_paper.pdf` | Board paper |
 | `07_presentation.pdf` | Presentation |
 | `data/` | CSVs used for the Power BI report |
