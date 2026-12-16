@@ -143,7 +143,8 @@ The Power BI report (`capstone_sizwe.pbix.`) has five pages: the answer, why mar
 | `04_model.xlsx` | Financial model with assumptions on their own sheet |
 | `capstone_sizwe.pbix.` / `capstone_sizwe.pbix.` | Power BI report and PDF copy |
 | `06_board_paper.pdf` | Board paper |
-| `07_presentation.pdf` | Presentation |
+| `07_presentation.pdf` | Presentation (PDF) |
+| `07_presentation.pptx` | Presentation (PowerPoint, with charts) |
 | `data/` | CSVs used for the Power BI report |
 
 ---
